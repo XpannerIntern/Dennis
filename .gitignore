@@ -53,3 +53,27 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+# 빌드 결과물 (용량만 차지하고 다시 생성 가능한 파일들)
+Debug/
+Release/
+*.obj
+*.o
+*.hex
+*.elf
+*.eep
+*.lst
+*.map
+*.srec
+
+# Microchip Studio / Atmel Studio 설정 파일
+.vs/
+*.vssscc
+*.vspscc
+*.suo
+*.user
+*.bak
+
+# 보안 정보가 포함된 파일 (가장 중요!)
+# 아래 섹션에서 설명하는 보안 전용 헤더 파일을 제외합니다.
+Personal_Info.h
